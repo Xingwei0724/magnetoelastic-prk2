@@ -1,0 +1,17 @@
+"""Section 6.5, material constants in SI units and dimensionless scales."""
+import numpy as np
+
+
+CELLS, STEPS, TIME_NS, SAMPLE_EVERY = (40, 12, 12), 500, 1.0, 5
+METHOD, QUADRATURE = "hu", 6
+MU0, MS, A = 1.25663706e-6, 1.5e6, 1.5e-11
+GAMMA, ALPHA, DENSITY = 1.761e11, .005, 7900.0
+S0 = MU0*MS**2
+ELL = np.sqrt(2*A/S0)
+TIME_SCALE = GAMMA*MU0*MS/(1+ALPHA**2)
+ETA = DENSITY * (ELL * TIME_SCALE)**2 / S0
+MU_PA, LAM_PA, LAMBDA_S = 54e9, 172e9, 30e-6
+MU, LAM, KAPPA = MU_PA/S0, LAM_PA/S0, 1.5*LAMBDA_S
+FIELDS = [0., 3e-4, 7e-4]
+TRACTIONS_PA, TRACTION_PENALTY = [0., 50., 100.], 10.
+QUICK_CELLS, QUICK_STEPS = (6, 2, 2), 3

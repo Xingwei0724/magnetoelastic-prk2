@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using these experiments."
+type: software
+version: "1.0.0-rc.1"
+repository-code: "https://github.com/Xingwei0724/magnetoelastic-prk2"
+title: "Reproduction package for the magnetoelastic PRK2 method"
+authors:
+  - family-names: Cai
+    given-names: Yongyong
+  - family-names: Yang
+    given-names: Xingwei
+preferred-citation:
+  type: unpublished
+  title: >-
+    A second-order, linear, decoupled, length-preserving, and unconditionally
+    energy-stable mixed finite element method for the Landau–Lifshitz
+    equation coupled to elastodynamics
+  authors:
+    - family-names: Cai
+      given-names: Yongyong
+    - family-names: Yang
+      given-names: Xingwei

@@ -1,0 +1,15 @@
+# Source digests and reference checksums depend on the exact file bytes.
+*.py -text
+reference_data/** -text
+*.npz binary
+*.png binary
+
+*.md text eol=lf
+*.yml text eol=lf
+*.cff text eol=lf
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
+/reference_sha256.json text eol=lf
+/provenance.json text eol=lf
+/requirements.txt text eol=lf
+/linux-64-explicit.txt text eol=lf

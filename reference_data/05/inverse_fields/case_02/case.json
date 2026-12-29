@@ -1,0 +1,8 @@
+{
+  "traction_Pa": 50.0,
+  "case_number": 2,
+  "experiment": "inverse_transverse",
+  "method": "hu",
+  "steps": 500,
+  "time_ns": 1.0
+}

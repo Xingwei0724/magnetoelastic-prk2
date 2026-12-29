@@ -1,0 +1,17 @@
+# Experiment results, including the FFCx cache and machine-specific logs
+/results/
+
+# Local environments and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local configuration
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

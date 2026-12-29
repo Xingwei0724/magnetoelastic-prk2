@@ -1,0 +1,19 @@
+name: magnetoelastic-prk2
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.14
+  - fenics-dolfinx=0.10.0
+  - fenics-basix=0.10.0
+  - fenics-ffcx=0.10.1
+  - fenics-ufl=2025.2.0
+  - gcc_linux-64
+  - libblas=*=*openblas
+  - numpy=2.3.5
+  - scipy=1.17.1
+  - matplotlib-base=3.10.8
+  - petsc=3.24.1=real*
+  - petsc4py=3.24.1
+  - mpi4py=4.1.1
+  - mpich=4.3.2
+  - mumps-mpi=5.8.1

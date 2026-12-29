@@ -1,0 +1,555 @@
+{
+  "reference_files": {
+    "01/cuboid_space.csv": {
+      "operation": "terminal norms at the published refinement levels",
+      "original_sha256": {
+        "code/01_convergence_inertia/hexahedron_fenicsx/hex_space_error_inertia.txt": "b2b4318ec41bd94d869b5a10f344ec7affa273afd92782083900036b4cb5acee"
+      }
+    },
+    "01/cuboid_time.csv": {
+      "operation": "terminal norms at the published refinement levels",
+      "original_sha256": {
+        "code/01_convergence_inertia/hexahedron_fenicsx/hex_time_error_inertia.txt": "d47b4df61ba0db8c65e5f7b0ff611c061b5615f9e2b14e9ada69126582968ab8"
+      }
+    },
+    "01/tetrahedron_space.csv": {
+      "operation": "terminal norms at the published refinement levels",
+      "original_sha256": {
+        "code/01_convergence_inertia/tetrahedral_fenicsx/tet_space_error_inertia.txt": "f2b23ab1c81c34886601c49ca8268ccc3a01be6784a490e77e7f5aeef70239a0"
+      }
+    },
+    "01/tetrahedron_time.csv": {
+      "operation": "terminal norms at the published refinement levels",
+      "original_sha256": {
+        "code/01_convergence_inertia/tetrahedral_fenicsx/tet_time_error_inertia.txt": "83333fa3d8bc577b7d6268e74fd60ae6524a0ab2880c1bbfe4b84c7f28cb85be"
+      }
+    },
+    "02/records.json": {
+      "operation": "condensed per-repeat records and stage diagnostics",
+      "original_sha256": {
+        "code/02_four_comparision/results/ilu0_comparison/20261214T070824923473Z/2N_least_aligned_axis_r1.json": "57e4719ea0fdc104978dcc1f2c42a0bfe25b68c3604284d382fa804375a07c6e",
+        "code/02_four_comparision/results/ilu0_comparison/20261214T070824923473Z/3N_r1.json": "9198bd12072269b11e06fcdc0de299a413a605847bc0842a4b220aa37b74792c",
+        "code/02_four_comparision/results/ilu0_comparison/20261214T070824923473Z/6N_r1.json": "a27bcdfed08476250b628d546846a02605aabdf567a11f5887e349c91db45ffb",
+        "code/02_four_comparision/results/ilu0_comparison/20261214T070908459399Z/2N_least_aligned_axis_r1.json": "d07c00e95869b0190192dbeec998b4b69b8a443d96f8afb41dd65790f6e371e7",
+        "code/02_four_comparision/results/ilu0_comparison/20261214T070908459399Z/2N_least_aligned_axis_r2.json": "e6db536aab095620e3327ee0a6def29178c92cfcddab5bed4c764a0a2d687b17",
+        "code/02_four_comparision/results/ilu0_comparison/20261214T070908459399Z/3N_r1.json": "739e9169dc04c4e2cab8e96f0120139b14e8b370d4f429e3b8da71aaef3deb77",
+        "code/02_four_comparision/results/ilu0_comparison/20261214T070908459399Z/3N_r2.json": "2648fac1aee9fbbfde761ff0a836bf23a19899063ef8468ad5d33a03e3e44965",
+        "code/02_four_comparision/results/ilu0_comparison/20261214T070908459399Z/6N_r1.json": "0431b0e3fdbcab8ea008374d5a4a7bcc6ff1fe13772c264cac50357daf563259",
+        "code/02_four_comparision/results/ilu0_comparison/20261214T070908459399Z/6N_r2.json": "756968b2c33589644ab9080021c3f9c3c8726ad39283f9b1e0d68a8fea74cc54",
+        "code/02_four_comparision/results/ilu0_comparison/20261214T071024456639Z/4N_r1.json": "e004c05bccda2ea812c6dc597c32093b52a4d54cd629b9ec8bffa0e782aced83",
+        "code/02_four_comparision/results/ilu0_comparison/20261214T071024456639Z/4N_r2.json": "fcbc1bdb56f7bebbe3ef93f9795bfc50f2cd9fce0aa09a05f15afcce85ef81c9",
+        "code/02_four_comparision/results/ilu0_comparison/20261214T071024456639Z/4N_r3.json": "1924b7d1ab4f26949f11468ca02de94206f5f35d4d793cc21940b006d909173f",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n08_p1_2N_r1.json": "234e40d08ca6cdd4f3b59ec5b77e3d561636bc00fa79a9e14b9ec0367bef7ad9",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n08_p1_2N_r2.json": "1166a1839bf3153ae3cc12044790f6225101e21da492754e129a900a3ba6e51a",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n08_p1_2N_r3.json": "404a8a815bd9250d4981a96c20e94ea878f29a50a0764324a97898eb8012a567",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n08_p1_3N_r1.json": "5f1e28fed9d7395daaa6fdb618c246c963bc8f49a053ccb01115804ab1990ae1",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n08_p1_3N_r2.json": "3287180f71d684c1d2a3302baad319ca2b09077df00ecf2af72373e74edfd17d",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n08_p1_3N_r3.json": "519a9299378fc5c112b096ccd55089ee8d8e95701a4b3947ab6462e72d5c4c11",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n08_p1_4N_r1.json": "427d2497a47eb88614b62088e9dc6e66daae04f03098e3a89ca6885dcaccf6f2",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n08_p1_4N_r2.json": "4583ff3334fa438be14e8083edbfb0cd68b656a0b1752f1532d0885010883631",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n08_p1_4N_r3.json": "ff988f49d58f3c3b48050cbb971382791d498c052376c80d1eda44292145d01c",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n08_p1_6N_r1.json": "dc926e1ec753f48a136054b2c9bb578e093415d5a40ce00c8e075f4cc18d9db7",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n08_p1_6N_r2.json": "8739f40f413cc85102d130aa9a32aa9fba7729cdd77943cd0d1a56d97f513767",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n08_p1_6N_r3.json": "c6d0bdc7c4848e0849cfa30163e746ebb8fe86e5248dbe60d8dc76bcb8250110",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n16_p1_2N_r1.json": "9641415e6fa8d60d8dee9572e6e41d79e655528fd8e59ad1e7b54dc650e9fda5",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n16_p1_2N_r2.json": "8eb8145f54bf00300b864e03231569b9f89ce8facaf81eb05cbafb50aedf6372",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n16_p1_2N_r3.json": "6b9354418713669cb828881d23c5f8a95e891f9887e16389e511600933f75a5c",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n16_p1_3N_r1.json": "40f4b33e9e7a34d6618035e30aface4360545b153633676187a2c57ce029249c",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n16_p1_3N_r2.json": "84b9f526cac1076c7a42702f8358175fb7c87722fd7cbc26e53c886d6fc072bc",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n16_p1_3N_r3.json": "e0decd82d2adc3b4b8a8a031f7d021e49d1f24da0e610d74fa4edc167dda8f11",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n16_p1_4N_r1.json": "e4cbad3420e38d35f6baf231d8e9cfe32dad6a48951ce929cfd6db7ee1e4a772",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n16_p1_4N_r2.json": "d64d936e2eef5a329a8c4889a6d1b6100c65219b8800080b1a0977bc67e1d905",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n16_p1_4N_r3.json": "6de32f050c911d9826e2fb41fe4e93be0613a9140d32bf4459b804023a1d07aa",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n16_p1_6N_r1.json": "a271a356f452d7ac61922a7be1e5d372e239862e22baec98adfe3c6870504951",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n16_p1_6N_r2.json": "71ceef90db007d63d40c1d2c81bdd0b28997d15d17840ce85f18b3e0d5f64cec",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n16_p1_6N_r3.json": "5b6c472bd68105939f41882d0e9a163d853412164bd065d595157c6ee209af7b",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n32_p1_2N_r1.json": "89859ab2ab8be41f2e1c02d1d33fd1434a989babeb67aad42b787c9c75f6861c",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n32_p1_2N_r2.json": "d9582ac4b7bd98602b8c85388741a47947e06524bb9ecff407350e3912a8df99",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n32_p1_2N_r3.json": "a692f70419da63113971235b6c1a21f8f883c8062df8ce04e44f3e0a72748712",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n32_p1_3N_r1.json": "7cc128757781ab867f3cc2b8f3255c5a65cbfb809e673bccd6cefb233fc884f1",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n32_p1_3N_r2.json": "6d35bb1ec6b08a0ac4c907b69af344f6424a7d5c51c999a62ad43e3a31409530",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n32_p1_3N_r3.json": "8b057a7d0d589d023d68cef1640481a99a64a8566583cc2c1581357b91d32481",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n32_p1_4N_r1.json": "95554d6ec67cd25c767591d6018db811df89fdd7a08b5821ebb0d87c388a240f",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n32_p1_4N_r2.json": "74ad70aebbd7d5374b74a09f0fe8de3e38940a3559484bd79a3db29c17bbe45a",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n32_p1_4N_r3.json": "91b361ab6c891d041698997ea0b9eed58d6992aec414fcd3fc006e225024fee1",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n32_p1_6N_r1.json": "5fa5ef531dea31571af6268c23f84502b78893d255ae90e0d1a60d85f60e2e0b",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n32_p1_6N_r2.json": "9edc51ff0d352ebe69df4595f79de63d4bc01a0647405644f7aa48aaf757d1f4",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/cases/mumps_n32_p1_6N_r3.json": "61c8b4461097a155bd96b0bc189ee858ef695a67c505a76df826b3fbee5cd424",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/C2/cases/gmres_no_pc_n32_p1_2N_r1.json": "521a4aa45a1f3b92084d9697258dc5ff9bb1b64c2e02cf1f79db4f3e816ada9b",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/C2/cases/gmres_no_pc_n32_p1_2N_r2.json": "684161902a3b9cc9693b0faa0ef838c943aa013bde9380907b031819b68014a0",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/C2/cases/gmres_no_pc_n32_p1_2N_r3.json": "c5a90be8f91ac224027015101e28a4d1e33db1fe4d12f1ad18c8a1a9afcfde4b",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/C2/cases/gmres_no_pc_n32_p1_3N_r1.json": "3ff731c746a9cbf8bccf8a2cd9d10d40721a3ea21a3b0f60ad7e4a530a1a55b1",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/C2/cases/gmres_no_pc_n32_p1_3N_r2.json": "cecf33f2e5fc3621473c792695d455f7806ae6cb5f82c6510b3cff799c7ba99d",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/C2/cases/gmres_no_pc_n32_p1_3N_r3.json": "19182bf3449c61a2d4c864bd48c6897740880b325a48f280233588f528e22de2",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/C2/cases/gmres_no_pc_n32_p1_4N_r1.json": "cd7174cc2a2651ca23b5e26c508d96e7e551e90677eac8e4da3dbef38fb9630d",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/C2/cases/gmres_no_pc_n32_p1_4N_r2.json": "d4dddb1c459c4067a153bfeffdf956822c0315a40fbf6165719dca072871c2b4",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/C2/cases/gmres_no_pc_n32_p1_4N_r3.json": "3efbfebda80463719112e205ed792c945de616c8296a21589a18b738bcbdbb6e",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/C2/cases/gmres_no_pc_n32_p1_6N_r1.json": "04c18c7b251b8be05f353122f37e5cf847018b09c731dc88be58f9bf7f7a4da6",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/C2/cases/gmres_no_pc_n32_p1_6N_r2.json": "ca76c3498eb8e9a16f7d42b1004b2e690a680b959dd543fe031d21f51291de50",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/C2/cases/gmres_no_pc_n32_p1_6N_r3.json": "473531df0af987e2ba2bd19ade4910d41c6bd339fbb143fea3bdc37676409f2c",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/C2/provenance.json": "4284a5149c556c032a806b68380d18a70440e9b08343af61fd12fc2290627794",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/references/reference_n16.npz": "9f32854e0ed5025f15f927eae61ac80fe2085838b6846eda338aa7ec3781a665",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/references/reference_n32.npz": "ffa0729c15055177131e1499ffe95e88ea070189a56e2337e524aed23aeb4dfd",
+        "code/02_four_comparision/results/serial_comparison/20261128T050623085166Z/A/references/reference_n8.npz": "ccaa03cc7a129b68506460cdf9d4c2f4055763268dacfa7d3be6c7547113307a"
+      }
+    },
+    "03/energy_boundedness/energy_boundedness_history.txt": {
+      "operation": "data rows unchanged, source paths in headers made relative",
+      "original_sha256": {
+        "code/03_energy_inertia/results/energy_boundedness/energy_boundedness_history.txt": "3e2d81cac121a99ea4027453cdd8e8b46431897afd4a26e5bc861f3934ca6d0f"
+      }
+    },
+    "03/energy_boundedness/energy_boundedness_summary.txt": {
+      "operation": "data rows unchanged, source paths in headers made relative",
+      "original_sha256": {
+        "code/03_energy_inertia/results/energy_boundedness/energy_boundedness_summary.txt": "62fd782d6a53a3f234f00988ffc1897f9ab6f3896e4d271ab008aed53435489d"
+      }
+    },
+    "03/lambda_consistency/lambda_consistency_history.txt": {
+      "operation": "data rows unchanged, source paths in headers made relative",
+      "original_sha256": {
+        "code/03_energy_inertia/results/lambda_consistency/lambda_consistency_history.txt": "f24c08a096e2e8bd2e77833b2df54a571c73a9ce9d7318198010386daec3e425"
+      }
+    },
+    "03/lambda_consistency/lambda_consistency_summary.txt": {
+      "operation": "data rows unchanged, source paths in headers made relative",
+      "original_sha256": {
+        "code/03_energy_inertia/results/lambda_consistency/lambda_consistency_summary.txt": "a948906061ee36e536381a1bbf4eb220cb29cc77665277c96c539a06e3d9bcb2"
+      }
+    },
+    "03/prk2_bdf2_exchange/prk2_bdf2_exchange_history.txt": {
+      "operation": "data rows unchanged, source paths in headers made relative",
+      "original_sha256": {
+        "code/03_energy_inertia/results/prk2_bdf2_exchange/prk2_bdf2_exchange_history.txt": "ced42d5c8babcef00c18fc754c50371a4e23036766bde543da97b6b5648f5ee3"
+      }
+    },
+    "03/prk2_bdf2_exchange/prk2_bdf2_exchange_summary.txt": {
+      "operation": "data rows unchanged, source paths in headers made relative",
+      "original_sha256": {
+        "code/03_energy_inertia/results/prk2_bdf2_exchange/prk2_bdf2_exchange_summary.txt": "b625e488faacb2eba8c1f88b5a56120b0dda89e50eaae4d3c91d1e65e503aa34"
+      }
+    },
+    "04/comparison_n16.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/04_1_nearimpressible_inertia/results/comparison_n16.txt": "0a71e3fc94d44b0780f8669ac8669adfab1270e08779981814ca87fbc3b37c53"
+      }
+    },
+    "04/work_precision/n16/lambda1/summary.csv": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/04_1_nearimpressible_inertia/results/work_precision/n16/lambda1/summary.csv": "c7f10130e2611b3bd0636adeb16dfe3c4dbee4c87df69a2706454cc539faa07a"
+      }
+    },
+    "04/work_precision/n16/lambda1/timings.csv": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/04_1_nearimpressible_inertia/results/work_precision/n16/lambda1/timings.csv": "c119765e1b48572dee1a81adb9bec444cec7558ccaa3002c88ccb2e740b22374"
+      }
+    },
+    "04/work_precision/n16/lambda10/summary.csv": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/04_1_nearimpressible_inertia/results/work_precision/n16/lambda10/summary.csv": "ad1790d976990f7a1d12a7b0b5ea2c210adfb641abe10f5906e5fccfb2f18341"
+      }
+    },
+    "04/work_precision/n16/lambda10/timings.csv": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/04_1_nearimpressible_inertia/results/work_precision/n16/lambda10/timings.csv": "87ec2e8b389c5e3e6fabf97276cae3b122406a6e3503319b05af078b3b656993"
+      }
+    },
+    "04/work_precision/n8/lambda1/summary.csv": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/04_1_nearimpressible_inertia/results/work_precision/n8/lambda1/summary.csv": "865e8eeefce516dbf9f94a7a24070d580198f5321adc30a814a0efadcab7d30a"
+      }
+    },
+    "04/work_precision/n8/lambda1/timings.csv": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/04_1_nearimpressible_inertia/results/work_precision/n8/lambda1/timings.csv": "df1129f4165c6b170b389130d41f5680a15849a34867305f7efe9e8e7754b6fd"
+      }
+    },
+    "04/work_precision/n8/lambda10/summary.csv": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/04_1_nearimpressible_inertia/results/work_precision/n8/lambda10/summary.csv": "3c1e29ed1f17a374ce6185d0b178944dec540d1f71e4969c66df16d4cd7959ca"
+      }
+    },
+    "04/work_precision/n8/lambda10/timings.csv": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/04_1_nearimpressible_inertia/results/work_precision/n8/lambda10/timings.csv": "9001bef10c99453906c34581fd6a89be28d0f3cf0b3b839442fdea07fbe39f45"
+      }
+    },
+    "05/direct.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/05_fecosib_inertia/results/direct.txt": "d970503201757a5de75fd7e143265b053ed13ea0f9084ba7cad43fd6e806fe3b"
+      }
+    },
+    "05/direct_fields/case_01/case.json": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "build/fecosib_effect_previews/direct_fields/case_01/case.json": "0e61a4e3e0d9b01a257f7a66b7b79aceef0ca8377c2c66bbbcac67d1beec3949"
+      }
+    },
+    "05/direct_fields/case_01/fields/step_0000.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "build/fecosib_effect_previews/direct_fields/case_01/fields/step_0000.npz": "ccda6855d6fff159ae4e2e0503d50b7d90b26c163baec7df7e6ca3cad1380bea"
+      }
+    },
+    "05/direct_fields/case_01/fields/step_0125.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "build/fecosib_effect_previews/direct_fields/case_01/fields/step_0125.npz": "4fc2281772f405c9311ea357ba83c320f14f7c1930124a5da1daa11094f27f51"
+      }
+    },
+    "05/direct_fields/case_01/fields/step_0250.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "build/fecosib_effect_previews/direct_fields/case_01/fields/step_0250.npz": "ef8db04b3f74a671241d6cca03cb051baf86e258cc52f76ecf257da20cbb5187"
+      }
+    },
+    "05/direct_fields/case_01/fields/step_0500.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "build/fecosib_effect_previews/direct_fields/case_01/fields/step_0500.npz": "c2a121d46e3456d1e9b22fe2e3fea6a0a947db43a145b46094dbe226698bd5d5"
+      }
+    },
+    "05/direct_fields/case_02/case.json": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "build/fecosib_effect_previews/direct_fields/case_02/case.json": "68e538802c017e2be09bf777a52196e49ab1b0301e499516989d7aaf8f39bba2"
+      }
+    },
+    "05/direct_fields/case_02/fields/step_0000.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "build/fecosib_effect_previews/direct_fields/case_02/fields/step_0000.npz": "ccda6855d6fff159ae4e2e0503d50b7d90b26c163baec7df7e6ca3cad1380bea"
+      }
+    },
+    "05/direct_fields/case_02/fields/step_0125.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "build/fecosib_effect_previews/direct_fields/case_02/fields/step_0125.npz": "aa685f88510a3c8d396dc708aa439e160f309d860dc877ec2785717186e650c3"
+      }
+    },
+    "05/direct_fields/case_02/fields/step_0250.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "build/fecosib_effect_previews/direct_fields/case_02/fields/step_0250.npz": "45b679347f8f8184b8c3f0cf9ee4655c69512361e12ae0f01fad302f271e708c"
+      }
+    },
+    "05/direct_fields/case_02/fields/step_0500.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "build/fecosib_effect_previews/direct_fields/case_02/fields/step_0500.npz": "3a498b5508bbf81812bd5a59abea14d58a1baff6fb70f379a2c540aa053e3046"
+      }
+    },
+    "05/direct_fields/mesh.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "build/fecosib_effect_previews/direct_fields/mesh.npz": "79a614f535ee20bd879cff4d7399bba7a1272b929570d28b9391493a3f087633"
+      }
+    },
+    "05/inverse_fields/case_01/case.json": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/05_fecosib_inertia/results/inverse_fields/case_01/case.json": "3b20ba63cc723d91aa1f28c0e0b9e04f8c43050d18fdb0d85834b32abcc9a18e"
+      }
+    },
+    "05/inverse_fields/case_01/fields/step_0000.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/05_fecosib_inertia/results/inverse_fields/case_01/fields/step_0000.npz": "e760e13645828c1647d80cf2b460eab3f566939be0500f22f38efc836156c459"
+      }
+    },
+    "05/inverse_fields/case_01/fields/step_0500.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/05_fecosib_inertia/results/inverse_fields/case_01/fields/step_0500.npz": "b431857fb3ace4cf62bef87e26ca7b24b87381c76408881fcbb5e0c4f91e87f2"
+      }
+    },
+    "05/inverse_fields/case_02/case.json": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/05_fecosib_inertia/results/inverse_fields/case_02/case.json": "9d2bb8cddc556662919cb5c11bbcdf9199c389f97e3f9f7710686f0762edf843"
+      }
+    },
+    "05/inverse_fields/case_02/fields/step_0500.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/05_fecosib_inertia/results/inverse_fields/case_02/fields/step_0500.npz": "fa5ecf3460fd014818a2679b58a96258138a42f9ad4415a1ec41e936f89b5c5c"
+      }
+    },
+    "05/inverse_fields/case_03/case.json": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/05_fecosib_inertia/results/inverse_fields/case_03/case.json": "13a4436a0105e498e9a9d0bef4e79ae631e5a12711a8e13a43e14ba47f27da6f"
+      }
+    },
+    "05/inverse_fields/case_03/fields/step_0500.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/05_fecosib_inertia/results/inverse_fields/case_03/fields/step_0500.npz": "6fcf04f8a228d7d33893d269605d337c74d34283a5108cd39e2d5a0dbe9698f5"
+      }
+    },
+    "05/inverse_fields/mesh.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/05_fecosib_inertia/results/inverse_fields/mesh.npz": "79a614f535ee20bd879cff4d7399bba7a1272b929570d28b9391493a3f087633"
+      }
+    },
+    "05/inverse_transverse.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/05_fecosib_inertia/results/inverse_transverse.txt": "8c16de8a0bea7e160034f6261425b0788ef1eaae05dae4289f2805fd9d387274"
+      }
+    },
+    "06/fixed_m/curvature_replay/fixed_m_3200_dt1.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/curvature_replay/fixed_m_3200_dt1.txt": "b5bd160902c5a22401bac15ba815a2ef0850b292eb5a75435f8e3424304e6cfe"
+      }
+    },
+    "06/fixed_m/curvature_replay/fixed_m_50_dt1.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/curvature_replay/fixed_m_50_dt1.txt": "9a8a7d0aa054ee5355f40cde75a0073fc3d93bf636646d86789f4469b86c7f28"
+      }
+    },
+    "06/fixed_m/curvature_replay/fixed_m_800_dt1.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/curvature_replay/fixed_m_800_dt1.txt": "48d166d7da794bef5e07cc0af4ac689ef0a1abe2132f170aec67f9d1ead5646d"
+      }
+    },
+    "06/fixed_m/curvature_replay/replay_3200.json": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/curvature_replay/replay_3200.json": "8b0dd0baa87f0987c74fb5246d43804ca72fbc0ad222f5a75c4e696bbf213a02"
+      }
+    },
+    "06/fixed_m/curvature_replay/replay_50.json": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/curvature_replay/replay_50.json": "03bb11bdc901fdd01c6df81f20764f7cce2e19c0abacb76b198df6a93a682054"
+      }
+    },
+    "06/fixed_m/curvature_replay/replay_800.json": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/curvature_replay/replay_800.json": "83df17166f2be32ad7eefd939f372151626c65bb2bf5039c9f4a9ff2551f0f34"
+      }
+    },
+    "06/fixed_m/fixed_m_3200_dt1.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/fixed_m_3200_dt1.txt": "49b45f6a0767675e56406f136c445e8d6fd97268de0907963e051aa476acd73c"
+      }
+    },
+    "06/fixed_m/fixed_m_50_dt1.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/fixed_m_50_dt1.txt": "1db18f172a3b5b9df4390239fa0fec6246de3d094c020f18f7b56104fce9e91b"
+      }
+    },
+    "06/fixed_m/fixed_m_800_dt1.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/fixed_m_800_dt1.txt": "5d77f1f62b4168e78ba26ecfb81442279fd472d96f91dacee1f7ddf07d2ef302"
+      }
+    },
+    "06/fixed_m/loading_rate.json": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/loading_rate.json": "e9546e5917336486d4c42c99c9210d1f795367e66dc4732838f654667f97b683"
+      }
+    },
+    "06/fixed_m/midplane_3200_0.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/midplane_3200_0.npz": "4f433eef224ff74f3fdd0c906198468831a745f8703b3a2e591bd9bbdd3466f2"
+      }
+    },
+    "06/fixed_m/midplane_3200_800.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/midplane_3200_800.npz": "56815c131492fd212fb3caa411c21369b9df1c7bc88c2ede20438e2deef652c7"
+      }
+    },
+    "06/fixed_m/midplane_50_0.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/midplane_50_0.npz": "840f6821aecf410de0c86e498e3fd6f30f36068aa79f2849c9463fbff5847226"
+      }
+    },
+    "06/fixed_m/midplane_50_800.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/midplane_50_800.npz": "cde58b2d9da8f4abdfacf31e95d7fa9cb9ed2c6a27e2bb3dbe6db1adff89cabb"
+      }
+    },
+    "06/fixed_m/midplane_800_0.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/midplane_800_0.npz": "90451eb1a7ac8f9facb7ffbf755320b159b3a1a20b13f9270558a13d35c3576f"
+      }
+    },
+    "06/fixed_m/midplane_800_800.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/midplane_800_800.npz": "934bfe35dc9ad878e4da0f56e9b86f562da1ca1bbb19b01b4c308fc8a197d1c1"
+      }
+    },
+    "06/fixed_m/ramp_3200_dt1.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/ramp_3200_dt1.txt": "da2471eca36e992e3fe2c00b14f7fe007213c56524669effec89968666a62ab4"
+      }
+    },
+    "06/fixed_m/ramp_50_dt1.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/ramp_50_dt1.txt": "8f981e2a70905c94192ce1aa69d05b5329925d5d4de9caed5257d275dc2cb54d"
+      }
+    },
+    "06/fixed_m/ramp_800_dt1.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/ramp_800_dt1.txt": "b7794deaf87872220fc2e76dae4dd6639a15679d9f4e60db9b920d3d280869da"
+      }
+    },
+    "06/fixed_m/shape_3200_0.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/shape_3200_0.npz": "3cf8d671c0bf8509e8c69e1b75afc559127e04dd6efba079cc8b2206b1c4ebe4"
+      }
+    },
+    "06/fixed_m/shape_3200_800.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/shape_3200_800.npz": "fd9b3d97141985209d56d4523cc0fb8048c99c9f40c8c14f84423baded4a5bd6"
+      }
+    },
+    "06/fixed_m/shape_50_0.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/shape_50_0.npz": "b039cbbc43eab33e56723c128153555b37759790eabcad7859de130ada616021"
+      }
+    },
+    "06/fixed_m/shape_50_800.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/shape_50_800.npz": "29b09422f49887e0a017a58b27fd826e1eda1b55a7a257b9cd064b39e2b6871c"
+      }
+    },
+    "06/fixed_m/shape_800_0.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/shape_800_0.npz": "a029787455d278b713a6bfcbc4d08c28c70929539a27c3d07d1d75fadb1dc1fa"
+      }
+    },
+    "06/fixed_m/shape_800_800.npz": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/shape_800_800.npz": "84077945a002be93dacebcf0eba0b3927e7a9d1e453300ab0af12a19d86ae3df"
+      }
+    },
+    "06/fixed_m/static_replay.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/static_replay.txt": "dd1e62fc05636ce990587f0b827431ae01d999ceaea53384a552f2511ac875aa"
+      }
+    },
+    "06/fixed_m/summary.csv": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/fixed_m/summary.csv": "78b01b385f81c41bd97229f572811734ba8d9f5b70754d3f2e5d6a71276c8a1d"
+      }
+    },
+    "06/run.json": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/run.json": "b003636d5ce37cddbfc39882d663746477fb4d5b0cce60928ed92cb0f45c9f05"
+      }
+    },
+    "06/thin_field/field.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/thin_field/field.txt": "c2b5af5d85ca4b5fd9b4290603df891ce7a310df7ba1bb1ce985622b93f37b6b"
+      }
+    },
+    "06/thin_field/held_field.json": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/thin_field/held_field.json": "4726f81fead41597fdef02b3a817649df32c8e3f69a8e3264f2b6ddc3e9ade57"
+      }
+    },
+    "06/thin_field/history.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/thin_field/history.txt": "84006d078a9123e16bcec19e9b6518b58f73d1dc8d86326cc3ba7494dcd9e39e"
+      }
+    },
+    "06/thin_field/stationary.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/thin_field/stationary.txt": "192fd3cbab298f67b03d6c8420bee7a84a5e4ad949ff2009b17614deedc0ccec"
+      }
+    },
+    "06/thin_field/stationary_comparison.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/thin_field/stationary_comparison.txt": "aa9427044c40bed7b4ddd87f4a2892443d7f9d0ba761a60687dcfe127027d2c7"
+      }
+    },
+    "06/thin_field/thickness.txt": {
+      "operation": "byte copy",
+      "original_sha256": {
+        "code/06_stoney_inertia/results/refined_16x16x8/thin_field/thickness.txt": "03017a2f952ed3ae17b8ec774818f20c0e31805fed693dcf9a7e45b45cdeb0b5"
+      }
+    }
+  },
+  "historical_driver": {
+    "name": "unpreconditioned_gmres_comparison.py",
+    "batch": "20261128T050623085166Z/C2",
+    "archived_sha256": "608acb2d6c36f17d73de536c1054d36453612770c398136dc7bb74a0691eeea8",
+    "available_research_sha256": "a4b8cb21012bd04342d9ea96f9fbc8e328c8b5012fcbdf33a4933f9c47017d4e",
+    "recovered_sha256": "608acb2d6c36f17d73de536c1054d36453612770c398136dc7bb74a0691eeea8",
+    "verified_against": "20261128T050623085166Z/C2/provenance.json#source_sha256",
+    "change_scope": "Imports and aggregation of phase times in summarize() only. Later code uses math.fsum before the median.",
+    "c2_trials_checked": 12,
+    "table_5_unchanged": true
+  },
+  "historical_source_checks": {
+    "03": {
+      "coupled_solver_sha256": "1137880725c1db6fced5879e04ba4f492c083f00b3751f9a851fae6dd4d4a008",
+      "exchange_solver_sha256": "92df378dc6f6894ac65698c2274b0d04a8f6e99a343b1ec4a6765068a4d45a31",
+      "scope": "The coupled runs predate extra mechanics and loading options. The exchange-only runs used the later revision.",
+      "history_source_entries_matched": 15
+    },
+    "04": {
+      "scan_driver_sha256": "4c1ae1f05b38727da3e55b950aaab696ba8d4a87b1a86227384880e837f1c161",
+      "scope": "The original entry point set N=16, overriding the default of 8. All eight per-case records agree with the combined scan. The release selects 16 explicitly."
+    },
+    "05": {
+      "matched_history_source_entries": 8,
+      "recovered": {
+        "direct/prk2_optimized.py": "cb2f1ed73d2c70ea5794470297b0f5f2a1c12f157c6b6d74f2190d63c0c2c3ed",
+        "inverse_transverse/prk2_optimized.py": "e9fb3b2629dc4516cd4cc3c9cf12d2e09077c07f2ad62467562bba48c74cd0d2",
+        "inverse_transverse/inverse_transverse.py": "8db080a1ba6ee644ff59c297b3a81256530231a4e4e934922d2f5a37702fc3ac"
+      },
+      "scope": "The two histories use static initialization with gravity. The later optional zero-displacement branch and handling of an empty linear functional do not apply."
+    },
+    "06": {
+      "matched_run_source_entries": 12,
+      "loading_rate_sha256": "8017adf1a0f735bb88241233287f1f8e81370e42eb3b4d2120825257ed11e678",
+      "bending_surface_sha256": "fe5f26cf52a714b174a978d3c9e9208d511a24a0b6a26ea905af53dcc21ab217",
+      "scope": "The later export adds static curvature columns and allows averaged displacement traces at the film midplane. The evolution and static solvers are unchanged."
+    }
+  }
+}
