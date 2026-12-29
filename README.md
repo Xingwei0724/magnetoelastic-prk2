@@ -1,6 +1,6 @@
 # Magnetoelastic PRK2–Crank–Nicolson
 
-This repository reproduces the six numerical experiments in Section 6 of the [accompanying paper](#citation-and-reuse) by Yongyong Cai and Xingwei Yang. You can [rebuild the figures and tables](#quick-start) from the supplied data or [solve the equations](#recompute-the-simulations) with FEniCSx.
+This repository reproduces the six numerical experiments in Section 6 of the [accompanying paper](#citation-and-reuse). You can [rebuild the figures and tables](#quick-start) from the supplied data or [solve the equations](#recompute-the-simulations) with FEniCSx.
 
 The method couples the three-dimensional Landau–Lifshitz equation to linear elastodynamics. After a projected backward Euler startup, each step advances the magnetization in two linear Runge–Kutta stages and then updates stress and velocity with the Crank–Nicolson method. Nodal projection preserves unit length. When projection does not increase the exchange energy, the paper proves a finite-time energy bound without a time-step restriction.
 
